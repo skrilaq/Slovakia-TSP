@@ -23,9 +23,12 @@ python -m pip install -r requirements.txt
 python slovakia_tsp.py prepare
 python slovakia_tsp.py serve
 
+```
 Open a second terminal in the project folder and calculate the route:
+```bash
 python slovakia_tsp.py solve --start Bratislava --seconds 120 --map
-
+```
 Verify the saved result:
-
+```bash
 python slovakia_tsp.py verify results/report.json --start Bratislava
+```
